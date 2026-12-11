@@ -1,7 +1,7 @@
 ### <samp>&gt; Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">, I'm <a href="https://mvskiran.dev" target="_blank">Mvs Kiran</a></samp>
 
 
-Passionate self-taught front-end web developer and a freelance software engineer from India. My passion for software lies in dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
+Passionate self-taught front-end web developer from India. My passion for software lies in dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
 
 I am also an open-source enthusiast and maintainer. Author of www.reactchallenges.live
 
@@ -25,7 +25,7 @@ I am also an open-source enthusiast and maintainer. Author of www.reactchallenge
 [![Medium Badge](https://img.shields.io/badge/medium-%2312100E.svg?&style=for-square&logo=medium&logoColor=white)](https://medium.com/@mvskiran)
 - 💼 any freelance work? do reach, [email](mailto:kiranmvs07@gmail.com) :)
 - 💬 ask me about anything, I am happy to help;
-- Currently exploring NextJs, PWA, and Web3 (Blockchain, Ethereum and smart contracts)
+- Currently exploring LLM's,RAG's and AI workflow automations.
 - Curious Developer always tweaks element inspector!
 - Things aren’t always #000000 and #FFFFF!
 
@@ -38,14 +38,6 @@ I am also an open-source enthusiast and maintainer. Author of www.reactchallenge
 
 </br>
 
-📊 **This Week I Spent My Time On:**
-<!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 
 
 📈 **My GitHub Stats:**
